@@ -1,6 +1,6 @@
 import { qa, type Journey, type QA } from '../core/types';
 
-// Source: zapiski/04-zemlja-snov-in-energija.md
+// Source: zapiski/04-zemlja-snov-in-energija.md, zapiski/08-preverjanja-znanja.md
 
 const osnove: QA[] = [
   qa('Snov je vse, kar ima …', 'Maso in zavzema določeno prostornino', 'Maso in zavzema določeno površino', 'Barvo in zavzema določeno prostornino', 'Težo in zavzema določeno obliko'),
@@ -16,6 +16,7 @@ const osnove: QA[] = [
   qa('Kako zapišemo tekočo vodo?', 'H₂O(l)', 'H₂O(s)', 'H₂O(g)', 'H₂O(t)'),
   qa('Kako se obnašajo delci v trdni snovi?', 'Primaknjeni so in le nihajo na mestu', 'Povsem mirujejo na svojem mestu', 'Odmaknejo se drug od drugega', 'Zelo so razmaknjeni po celem prostoru'),
   qa('Kako so razporejeni delci v plinu?', 'Zelo razmaknjeni po celem prostoru', 'Primaknjeni in le nihajo na mestu', 'Zbrani v spodnjem delu posode', 'Tesno skupaj, a se prosto premikajo'),
+  qa('Ali delci v snovi popolnoma mirujejo?', 'Ne, delci se gibljejo', 'Da, v vseh snoveh', 'Da, v trdnih snoveh', 'Da, če snov ohladimo'),
 ];
 
 const voda: QA[] = [
@@ -29,6 +30,22 @@ const voda: QA[] = [
   qa('Kateri vir snovi pripada živi naravi?', 'Les iz dreves', 'Sol iz morske vode', 'Kovine iz rud', 'Posoda iz gline'),
   qa('Iz česa so bombažna in lanena vlakna?', 'Iz rastlin', 'Iz živalske dlake', 'Iz morske vode', 'Iz gline'),
   qa('Za kaj človek že od nekdaj izkorišča snovi iz narave?', 'Za prehrano, gradnjo, oblačila in orodje', 'Samo za prehrano in gradnjo, ne pa za orodje', 'Samo za izdelavo oblačil in posode', 'Samo za pridobivanje soli in kovin'),
+  qa('Kje je največ sladke vode na Zemlji?', 'V ledenih pokrovih in ledenikih', 'V rekah, potokih in jezerih', 'V oceanih in morjih', 'V oblakih in vodni pari'),
+  qa('Morsko vodo pustimo na soncu. Kaj ostane v posodi?', 'Sol, ker voda izpari', 'Sladka voda, ker sol izpari', 'Nič, ker izpari vse skupaj', 'Led, ker se voda strdi'),
+];
+
+// Viri snovi: živa narava, zrak in tla.
+const viri: QA[] = [
+  qa('Iz česa pridobivamo svilo?', 'Iz kokonov sviloprejk', 'Iz ovčje dlake', 'Iz lanenih vlaken', 'Iz mlečnega soka kavčukovca'),
+  qa('Iz česa pridobivamo volno?', 'Iz ovčje dlake', 'Iz kokonov sviloprejk', 'Iz bombažnih vlaken', 'Iz lanenih vlaken'),
+  qa('Iz česa pridobivamo kavčuk za gumo?', 'Iz mlečnega soka kavčukovca', 'Iz semen oljnih rastlin', 'Iz kokonov sviloprejk', 'Iz nafte, ki je v tleh'),
+  qa('Kje v rastlini dobimo rastlinska olja?', 'V semenih ali plodovih', 'V koreninah ali listih', 'V lubju ali lesu', 'V cvetovih ali steblu'),
+  qa('Katerega plina je v zraku največ?', 'Dušika', 'Kisika', 'Ogljikovega dioksida', 'Žlahtnih plinov'),
+  qa('Približno koliko kisika je v zraku?', '21 %', '78 %', '50 %', '2,5 %'),
+  qa('Kaj velja za zrak in pline v njem?', 'Zrak je zmes, plini so čiste snovi', 'Zrak je čista snov, plini so zmesi', 'Zrak in plini so vsi čiste snovi', 'Zrak in plini so vsi zmesi snovi'),
+  qa('Iz katere rude pridobivamo aluminij?', 'Iz boksita', 'Iz pirita', 'Iz apnenca', 'Iz granita'),
+  qa('Katere snovi so fosilne?', 'Nafta, premog in zemeljski plin', 'Les, volna in bombaž', 'Sol, glina in kamen', 'Boksit, pirit in železo'),
+  qa('Za kaj je nafta surovina?', 'Za plastiko, umetne mase in zdravila', 'Za steklo, porcelan in keramiko', 'Za bombaž, lan in volnena vlakna', 'Za baker, železo in aluminij'),
 ];
 
 const prehodi: QA[] = [
@@ -40,6 +57,7 @@ const prehodi: QA[] = [
   qa('Resublimacija je prehod iz …', 'Plinastega v trdno', 'Trdnega v plinasto', 'Plinastega v tekoče', 'Tekočega v trdno'),
   qa('Pri taljenju snov …', 'Segrevamo, da preide v tekoče stanje', 'Ohlajamo, da preide v tekoče stanje', 'Segrevamo, da preide v trdno stanje', 'Ohlajamo, da preide v plinasto stanje'),
   qa('Pri kondenzaciji snov …', 'Ohlajamo, da preide v tekoče stanje', 'Segrevamo, da preide v tekoče stanje', 'Ohlajamo, da preide v plinasto stanje', 'Segrevamo, da preide v plinasto stanje'),
+  qa('Kaj se zgodi z delci, ko snov segrevamo?', 'Gibljejo se hitreje', 'Gibljejo se počasneje', 'Povsem se ustavijo', 'Postanejo večji'),
 ];
 
 // Lastnosti stanj: delci in obnašanje trdnih, tekočih in plinastih snovi, segrevanje/ohlajanje (Boss).
@@ -56,13 +74,13 @@ const lastnosti: QA[] = [
 ];
 
 // Boss: lastnosti + prehodi + 4 vprašanja iz osnov in vode (snov, delci, slana voda, rude).
-const bossMix: QA[] = [osnove[0], osnove[2], voda[1], voda[4]];
+const bossMix: QA[] = [osnove[0], osnove[2], voda[1], voda[4], viri[6], viri[8]];
 
 export const snovi: Journey = {
   id: 'snovi',
   title: 'Snovi in agregatna stanja',
   icon: '🧊',
-  blurb: 'Delci, trdno–tekoče–plinasto in viri snovi',
+  blurb: 'Delci, agregatna stanja in viri snovi',
   theme: { bg: 0xcdeeff, ink: '#2a3550', dark: false, accent: 0x4aa3ff },
   stages: [
     {
@@ -168,6 +186,12 @@ export const snovi: Journey = {
           { text: 'Glina za posodo', emoji: '🏺', bin: 0 },
           { text: 'Rude za kovine', emoji: '⛏️', bin: 0 },
           { text: 'Morska voda za sol', emoji: '🧂', bin: 0 },
+          { text: 'Boksit za aluminij', emoji: '🥫', bin: 0 },
+          { text: 'Zrak za dušik in kisik', emoji: '🌬️', bin: 0 },
+          { text: 'Volna z ovc', emoji: '🐑', bin: 1 },
+          { text: 'Svila iz kokonov sviloprejk', emoji: '🐛', bin: 1 },
+          { text: 'Kavčuk za gumo', emoji: '🛞', bin: 1 },
+          { text: 'Olje iz semen', emoji: '🌻', bin: 1 },
           { text: 'Les za pohištvo', emoji: '🪑', bin: 1 },
           { text: 'Bombaž za oblačila', emoji: '👕', bin: 1 },
           { text: 'Lanena vlakna', emoji: '🧵', bin: 1 },
@@ -175,15 +199,17 @@ export const snovi: Journey = {
       },
       recap: [
         'Človek že od nekdaj izkorišča snovi iz narave: les za pohištvo, kamen za gradnjo, glina za posodo, rude za kovine, morska voda za sol.',
-        'Živa narava je tudi vir snovi: les iz dreves, bombaž in lan iz rastlin.',
+        'Živa narava je tudi vir snovi: les, bombaž, lan, volna, svila, kavčuk in rastlinska olja.',
+        'Iz zraka dobimo pline (dušik 78 %, kisik 21 %), iz tal rude (boksit za aluminij) in nafto.',
       ],
     },
     {
-      scene: 'Catch', icon: '🌊', label: 'Voda in viri',
-      data: { title: 'Voda in viri snovi', questions: voda, count: 8 },
+      scene: 'Catch', icon: '🌊', label: 'Voda, zrak in tla',
+      data: { title: 'Viri snovi', questions: [...voda, ...viri], count: 12 },
       recap: [
         'Voda pokriva približno 71 % Zemljinega površja.',
-        'Od vse vode na Zemlji je približno 97,5 % slane in le 2,5 % sladke.',
+        'Od vse vode na Zemlji je približno 97,5 % slane in le 2,5 % sladke; največ sladke je v ledu.',
+        'Zrak je zmes plinov. Nafta, premog in zemeljski plin so fosilne snovi.',
       ],
     },
     {

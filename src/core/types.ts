@@ -1,4 +1,4 @@
-export type JourneyId = 'vesolje' | 'zivljenje' | 'ekosistem' | 'snovi';
+export type JourneyId = 'vesolje' | 'zivljenje' | 'ekosistem' | 'snovi' | 'lastnosti' | 'kamnine';
 
 export interface Theme {
   bg: number;

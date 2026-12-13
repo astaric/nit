@@ -6,7 +6,8 @@ import { burst, makeCard, shuffle, txt, type Card } from '../../core/ui';
 
 export interface MatchData {
   title: string;
-  pairs: { a: string; b: string; ea?: string }[];
+  /** `ea` is an emoji, `ia` a texture shown on the left card. */
+  pairs: { a: string; b: string; ea?: string; ia?: string }[];
   perRound?: number;
 }
 
@@ -51,7 +52,7 @@ export class Match extends StudyScene {
 
       lefts.forEach((pi, row) => {
         const y = top + step * (row + 0.5);
-        const card = makeCard(this, 520, y, 860, h, pairs[pi].a, { fill: LEFT, size: sizeFor(pairs[pi].a) + 6, emoji: pairs[pi].ea });
+        const card = makeCard(this, 520, y, 860, h, pairs[pi].a, { fill: LEFT, size: sizeFor(pairs[pi].a) + 6, emoji: pairs[pi].ea, img: pairs[pi].ia, imgSize: h - 30 });
         card.c.setInteractive();
         L.set(pi, card);
         layer.push(card.c);
@@ -98,7 +99,7 @@ export class Match extends StudyScene {
               }
             });
           } else {
-            this.bad(`Ni prav! „${pairs[lp].a}“ → ${pairs[lp].b}`);
+            this.bad(pairs[lp].a ? `Ni prav! „${pairs[lp].a}“ → ${pairs[lp].b}` : `Ni prav! Ta znak pomeni: ${pairs[lp].b}`);
             lc.setFill(LEFT);
             picked = null;
             const shake = (t: Phaser.GameObjects.Container) =>

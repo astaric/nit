@@ -1,6 +1,6 @@
 # 2. poglavje: Zemlja, snov in energija (UČB. 27–39)
 
-> Vir: zvezek (fotke IMG_2228 desna stran, IMG_2229, IMG_2230).
+> Vir: zvezek (fotke IMG_2228 desna stran, IMG_2229, IMG_2230 in dvostranski posnetek »Viri snovi«).
 
 ## Snovi
 
@@ -70,6 +70,22 @@ Primer za vodo: led H₂O(s), voda H₂O(l), vodna para H₂O(g).
    - Voda pokriva približno **71 %** Zemljine površine.
    - Od vse vode na Zemlji je približno **97,5 % slane** in le **2,5 % sladke**.
 3. **Živa narava je tudi vir snovi:**
-   - les iz dreves,
-   - bombaž in lanena vlakna iz rastlin,
-   - … (nedokončano v zvezku)
+   - les – iz dreves,
+   - bombaž in lanena vlakna – iz rastlin,
+   - volna – iz ovčje dlake,
+   - svila – iz kokonov sviloprejk,
+   - kavčuk – iz mlečnega soka kavčukovca (izdelava gume),
+   - rastlinska olja – iz semen ali plodov rastlin.
+4. **Zrak je vir snovi.** Iz zraka pridobivamo različne pline:
+   - dušik (78 %),
+   - kisik (21 %),
+   - žlahtni plini,
+   - ogljikov dioksid.
+   - **Zrak je zmes, plini pa so čiste snovi.**
+5. **Tla so vir snovi.**
+   - Tla so vir **rud**, iz katerih pridobivamo kovine (baker, železo, aluminij, zlato …).
+   - Mineral **pirit**.
+   - Ruda **boksit** – pridobivanje aluminija.
+6. **V tleh je tudi nafta.**
+   - Nafta, premog in zemeljski plin so **fosilne snovi**.
+   - Nafta je surovina za **plastiko, umetne mase, zdravila**.
